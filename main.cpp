@@ -31,20 +31,40 @@ void parity_count() {
     (void)odds;
 }
 
+void vector_max() {
+    std::vector<int> values;
+    values.push_back(11);
+    values.push_back(29);
+    values.push_back(7);
+    int best = values[0];
+    for (std::size_t i = 1; i < values.size(); ++i) {
+        if (values[i] > best) best = values[i];
+    }
+    (void)best;
+}
+
+void count_bits() {
+    unsigned int n = 0b10110101u;
+    int bits = 0;
+    while (n != 0) {
+        bits += static_cast<int>(n & 1u);
+        n >>= 1;
+    }
+    (void)bits;
+}
+
 extern "C" int cedar_haven();
-extern "C" void sable_crescent();
-extern "C" void subtle_vale();
-extern "C" void mellow_vale();
-extern "C" void eager_haven();
+extern "C" void frost_ripple();
+extern "C" void placid_kite();
 
 int main() {
     alternate_sum();
     factorial_sum();
     small_factorial();
     parity_count();
-    sable_crescent();
-    subtle_vale();
-    mellow_vale();
-    eager_haven();
+    vector_max();
+    count_bits();
+    frost_ripple();
+    placid_kite();
     return cedar_haven();
 }
